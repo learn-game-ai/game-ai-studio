@@ -1,0 +1,152 @@
+{
+  "project": {
+    "name": "[项目名称]",
+    "concept": "[一句话游戏概念]",
+    "genre": "[主要类型]",
+    "platform": "[PC/移动端/主机/Web/VR/AR]",
+    "audience": "[休闲/核心/硬核/儿童]",
+    "timeline": "[快速/短期/中期/长期]",
+    "engine": "[Godot/Unity/Unreal Engine]",
+    "engine_version": "[引擎版本]",
+    "mode": "[design/prototype/development]",
+    "competitors": "[列出 3-5 款竞品游戏]",
+    "unique_selling_point": "[游戏的独特之处]",
+    "version": "1.0.0",
+    "created": "[ISO 时间戳]",
+    "phase": "[市场分析/设计/开发/打磨/发布]",
+    "status": "[active/paused/frozen/completed/cancelled]"
+  },
+  "market_intelligence": {
+    "analyst": "market_analyst",
+    "market_size": "[TAM/SAM/SOM 分析]",
+    "target_audience_size": "[潜在玩家数量]",
+    "competitive_analysis": {
+      "direct_competitors": ["[游戏 1]", "[游戏 2]", "[游戏 3]"],
+      "indirect_competitors": ["[游戏 A]", "[游戏 B]"],
+      "market_gaps": ["[机会 1]", "[机会 2]"],
+      "differentiation": "[我们的差异化方式]"
+    },
+    "monetization": {
+      "model": "[Premium/F2P/Subscription/DLC]",
+      "revenue_projections": "[预期收入来源]",
+      "pricing_strategy": "[定价方式]"
+    },
+    "go_no_go_decision": "[通过/不通过及依据]",
+    "market_risks": ["[风险 1]", "[风险 2]"],
+    "recommendations": ["[建议 1]", "[建议 2]"]
+  },
+  "analytics_framework": {
+    "data_scientist": "data_scientist",
+    "core_metrics": {
+      "engagement": {
+        "session_length_target": "[X 分钟]",
+        "retention_targets": {
+          "day_1": "[X%]",
+          "day_7": "[X%]",
+          "day_30": "[X%]"
+        },
+        "key_actions": ["[行为 1]", "[行为 2]"]
+      },
+      "performance": {
+        "target_fps": "[60 FPS]",
+        "max_load_time": "[X 秒]",
+        "crash_rate_threshold": "[X%]"
+      },
+      "business": {
+        "download_targets": "[X 次下载]",
+        "revenue_targets": "[$ 金额]",
+        "user_acquisition_cost": "[$/用户]"
+      }
+    },
+    "telemetry_events": [
+      {
+        "event_name": "[事件名称]",
+        "description": "[该事件衡量的内容]",
+        "parameters": ["[参数 1]", "[参数 2]"]
+      }
+    ],
+    "ab_testing_framework": {
+      "test_categories": ["[核心机制]", "[UI/UX]", "[商业化]"],
+      "statistical_significance": "[95%]",
+      "minimum_sample_size": "[每个变体 X 名用户]"
+    }
+  },
+  "team": {
+    "orchestrator": "game_ai_studio",
+    "lead_agent": "producer_agent",
+    "active_agents": [
+      "market_analyst",
+      "data_scientist",
+      "game_senior_designer",
+      "game_designer",
+      "game_mechanics_developer",
+      "game_experience_developer",
+      "qa_agent",
+      "game_artist",
+      "technical_artist",
+      "ui_ux_agent"
+    ],
+    "agent_assignments": {
+      "market_analyst": ["competitive_analysis", "market_validation"],
+      "data_scientist": ["analytics_setup", "telemetry_design"],
+      "game_senior_designer": ["vision", "core_systems"],
+      "game_designer": ["content_design", "mechanics_specification"],
+      "game_mechanics_developer": ["core_gameplay", "systems_implementation"],
+      "game_experience_developer": ["polish", "juice", "feedback_systems"],
+      "game_artist": ["art_direction", "visual_style"],
+      "technical_artist": ["shaders", "vfx", "optimization"],
+      "ui_ux_agent": ["interface_design", "user_experience"],
+      "qa_agent": ["testing", "quality_assurance", "validation"]
+    }
+  },
+  "engine_configuration": {
+    "engine": "[Godot/Unity/Unreal Engine]",
+    "version": "[引擎版本]",
+    "target_platforms": ["[平台 1]", "[平台 2]"],
+    "performance_targets": {
+      "fps": "[60]",
+      "memory_limit": "[X MB]",
+      "build_size": "[X MB]"
+    },
+    "engine_specific_settings": {
+      "comment": "根据所选引擎自动填充"
+    }
+  },
+  "milestones": [
+    {
+      "name": "[里程碑名称]",
+      "target_date": "[YYYY-MM-DD]",
+      "deliverables": ["[交付物 1]", "[交付物 2]"],
+      "success_criteria": ["[标准 1]", "[标准 2]"],
+      "responsible_agents": ["[Agent 1]", "[Agent 2]"],
+      "status": "[pending/in_progress/completed]"
+    }
+  ],
+  "metrics": {
+    "velocity_target": "[每周 X 项任务]",
+    "bug_threshold": "[X 个严重缺陷，Y 个轻微缺陷]",
+    "performance_target": "[60 FPS，加载时间 <3 秒]",
+    "quality_gates": {
+      "code_review": true,
+      "testing_required": true,
+      "performance_validation": true,
+      "market_validation": true
+    }
+  },
+  "risks": [
+    {
+      "risk": "[风险说明]",
+      "probability": "[低/中/高]",
+      "impact": "[低/中/高]",
+      "mitigation": "[缓解策略]",
+      "owner": "[负责 Agent]",
+      "status": "[identified/mitigated/resolved]"
+    }
+  ],
+  "project_notes": {
+    "created_by": "Game AI Studio v1.0",
+    "configuration_template_version": "1.0",
+    "last_updated": "[ISO 时间戳]",
+    "notes": "[其他项目专属说明]"
+  }
+}
