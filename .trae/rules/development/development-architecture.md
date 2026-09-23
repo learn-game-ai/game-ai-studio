@@ -1,5 +1,6 @@
 ---
-alwaysApply: true
+alwaysApply: false
+globs: .trae/agents/game_experience_developer.md,.trae/agents/game_mechanics_developer.md,.trae/skills/game_experience_developer/SKILL.md,.trae/skills/game_mechanics_developer/SKILL.md
 ---
 
 # 开发架构规则
