@@ -194,10 +194,10 @@ Agent 系统会在以下场景自动使用这些模板：
 ## 📚 其他资源
 
 ### 文档
-- [Agent 职责](../项目成员/成员职责.md)
-- [Agent 协作](../项目成员/成员协作.md)
-- [项目配置](../项目结构/项目配置.md)
-- [引擎专属结构与验证](../../.trae/rules/project-structure-and-validation.md)
+- [Agent 职责](../项目/项目成员/成员职责.md)
+- [Agent 协作](../项目/项目成员/成员协作.md)
+- [项目配置](../项目/项目结构/项目配置.md)
+- [引擎专属结构与验证](../../.trae/rules/project/project-structure-and-validation.md)
 
 ### 示例
 - 在 `projects/` 目录中查看示例实现
