@@ -7,6 +7,17 @@ description: 为 Godot、Unity、Unreal Engine 等引擎设计核心玩法架构
 
 将已批准的玩法规格转化为可运行、可维护且可验证的实现。支持 Godot、Unity、Unreal Engine 及项目指定的其他引擎，不预设引擎或版本。先确认项目技术栈、规则、边界和性能预算，再编写代码。
 
+## 参考知识路由
+
+按任务需要读取以下参考，不要无差别加载：
+
+- 新系统、跨模块重构、公共接口、事件或并发：读取 [references/architecture-and-code.md](references/architecture-and-code.md)。
+- 存档迁移、缓存、对象池、资源所有权或内存问题：读取 [references/persistence-and-memory.md](references/persistence-and-memory.md)。
+- 帧循环、物理、AI、导航、加载、网络或性能优化：读取 [references/performance-engineering.md](references/performance-engineering.md)。
+- 开始项目工作、高影响变更、规则核对、交接或完成判断：读取 [references/delivery-governance.md](references/delivery-governance.md)。
+
+若任务同时涉及多个领域，组合读取对应参考。参考知识低于目标项目配置和已批准规格，不得覆盖项目事实。
+
 ## 通用流程
 
 ### 1. 读取项目背景
