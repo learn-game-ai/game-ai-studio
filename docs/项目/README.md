@@ -23,16 +23,6 @@ flowchart LR
 
 每个阶段都有独立目标、交付物、成功标准和门禁。需求验收通过不等于项目阶段自动放行。
 
-阶段执行文档：
-
-- [POC 工作流](项目开发周期/POC/POC工作流.md)
-- [MVP 工作流](项目开发周期/MVP/MVP工作流.md)
-- [Pre-Alpha / 垂直切片工作流](项目开发周期/Pre-Alpha/Pre-Alpha工作流.md)
-- [Alpha 工作流](项目开发周期/Alpha/Alpha工作流.md)
-- [Beta 工作流](项目开发周期/Beta/Beta工作流.md)
-- [Release / Launch 工作流](项目开发周期/Release-Launch/Release-Launch工作流.md)
-- [Live Operations 工作流](项目开发周期/Live-Operations/Live-Operations工作流.md)
-
 ### 开发模式边界
 
 开发模式用于确定团队投入和交付深度，不能替代项目阶段或绕过阶段门禁。
