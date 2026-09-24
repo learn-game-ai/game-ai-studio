@@ -2,7 +2,7 @@
 
 游戏开发采用两层周期：
 
-1. **项目生命周期**决定当前版本处于什么成熟度阶段，从 POC 依次推进到 Live Operations。
+1. **项目开发周期**决定当前版本处于什么成熟度阶段，从 POC 依次推进到 Live Operations。
 2. **需求开发周期**决定单个需求如何交付。每个项目阶段都可以包含多轮需求开发，每轮均按“需求提出 -> 需求分析 -> 设计 -> 开发与构建 -> 测试验收”推进。
 
 ```mermaid
@@ -36,9 +36,9 @@ flowchart LR
 
 ## 文档导航
 
-### 项目生命周期
+### 项目开发周期
 
-- [项目生命周期](项目开发周期.md)：POC、MVP、Pre-Alpha / 垂直切片、Alpha、Beta、Release / Launch、Live Operations 的目标、交付物与门禁。
+- [项目开发周期](项目开发周期.md)：POC、MVP、Pre-Alpha / 垂直切片、Alpha、Beta、Release / Launch、Live Operations 的目标、交付物与门禁。
 
 ### 需求开发周期
 
