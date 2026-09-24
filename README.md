@@ -12,9 +12,14 @@ Game AI Studio 是一套终端中的 AI 游戏开发团队系统。它通过 1 �
 
 [项目开发周期](docs/项目/项目开发周期.md)按版本成熟度顺序推进：
 
-```text
-POC -> MVP -> Pre-Alpha / 垂直切片 -> Alpha -> Beta
-    -> Release / Launch -> Live Operations
+```mermaid
+flowchart LR
+    POC["POC<br/>概念验证"] --> MVP["MVP<br/>最小可行产品"]
+    MVP --> PRE["Pre-Alpha / 垂直切片<br/>品质与管线验证"]
+    PRE --> ALPHA["Alpha<br/>功能完整"]
+    ALPHA --> BETA["Beta<br/>内容完整与稳定"]
+    BETA --> RELEASE["Release / Launch<br/>正式发布"]
+    RELEASE --> LIVE["Live Operations<br/>持续运营"]
 ```
 
 每个阶段都有独立目标、交付物、成功标准和阶段门禁。
@@ -33,8 +38,14 @@ POC -> MVP -> Pre-Alpha / 垂直切片 -> Alpha -> Beta
 
 [项目需求开发](docs/项目/项目需求开发/需求开发周期.md)在每个项目阶段内循环执行：
 
-```text
-需求提出 -> 需求分析 -> 设计 -> 开发与构建 -> 测试验收
+```mermaid
+flowchart LR
+    PROPOSE["需求提出"] --> ANALYZE["需求分析"]
+    ANALYZE --> DESIGN["设计"]
+    DESIGN --> BUILD["开发与构建"]
+    BUILD --> VERIFY["测试验收"]
+    VERIFY -->|接受| DONE["完成并纳入候选构建"]
+    VERIFY -->|返工| ANALYZE
 ```
 
 ## 2. 新手入门
