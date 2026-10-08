@@ -9,6 +9,8 @@ alwaysApply: true
 - 可复用的文档模板统一保存在 `docs/templates/` 中。
 - `docs/templates/gdd_template.md` 用于游戏设计文档。
 - `docs/templates/feature_spec_template.md` 用于功能规格。
+- `docs/templates/technical_design_template.md` 用于复杂系统的技术设计。
+- `docs/templates/architecture_decision_record_template.md` 用于重大技术决策记录。
 - `docs/templates/handoff_template.md` 用于 Agent 交接。
 
 ## 自定义要求

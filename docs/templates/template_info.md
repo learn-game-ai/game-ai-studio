@@ -1,240 +1,87 @@
-# Game AI Studio 模板
-*生产就绪模板 v1.0*
+# 文档模板说明
 
-本目录包含 Game AI Studio 系统的核心模板，用于支持市场驱动、数据辅助和引擎优化的游戏开发。
+本目录保存跨项目复用的文档骨架。模板只定义结构和必填信息，不代表项目已完成对应分析、审批、实现或验证。
 
-## 📋 可用模板
+项目专属内容应基于模板生成到 `projects/[project-name]/`。具体项目的配置、预算、路径、人员和决策不得写回共享模板。
 
-### 核心项目模板
-1. **[project_config_template.json](project_config_template.json)** - 完整的项目配置
-   - 市场情报框架
-   - 分析设置
-   - 引擎专属设置
-   - 团队协调结构
+## 模板清单
 
-2. **[gdd_template.md](gdd_template.md)** - 游戏设计文档
-   - 市场分析集成
-   - 数据科学框架
-   - 引擎专属注意事项
-   - Agent 签署机制
+| 模板 | 用途 | 建议生成位置 |
+| --- | --- | --- |
+| [project_config_template.json](project_config_template.json) | 项目配置扩展结构参考 | `project-config.json` |
+| [market_analysis_template.md](market_analysis_template.md) | 市场、竞品、受众和 Go/No-Go 分析 | `resources/market-research/` |
+| [gdd_template.md](gdd_template.md) | 游戏愿景、核心循环、系统和体验设计 | `documentation/design/` |
+| [feature_spec_template.md](feature_spec_template.md) | 单项功能的行为、边界和验收 | `documentation/design/` 或 `documentation/technical/` |
+| [engine_setup_template.md](engine_setup_template.md) | 引擎、平台、依赖和技术环境 | `documentation/technical/` |
+| [analytics_setup_template.md](analytics_setup_template.md) | 遥测、指标、实验和隐私要求 | `documentation/technical/` |
+| [technical_design_template.md](technical_design_template.md) | 复杂系统的架构、数据、接口和质量设计 | `documentation/technical/` |
+| [architecture_decision_record_template.md](architecture_decision_record_template.md) | 重大技术决策及其替代方案和后果 | `documentation/technical/architecture/` |
+| [handoff_template.md](handoff_template.md) | Agent 或角色之间的交接与验收 | 对应交付物所在目录 |
 
-### 专项分析模板
-3. **[market_analysis_template.md](market_analysis_template.md)** - 市场分析 Agent
-   - 竞品分析框架
-   - 市场机会评估
-   - 通过/不通过决策结构
-   - 收入预测
+`project_config_template.json` 只是扩展结构参考。初始化项目和解释实际配置时，
+以初始化器行为和目标项目的 `project-config.json` 为准。
 
-4. **[analytics_setup_template.md](analytics_setup_template.md)** - 数据科学 Agent
-   - 遥测事件结构
-   - A/B 测试框架
-   - 性能监控
-   - 隐私合规
+## 选择方法
 
-### 技术模板
-5. **[engine_setup_template.md](engine_setup_template.md)** - 引擎专属设置
-   - Godot、Unity、Unreal Engine 配置
-   - 跨平台注意事项
-   - 性能优化
-   - 分析集成
+### 项目启动
 
-6. **[feature_spec_template.md](feature_spec_template.md)** - 功能规格
-   - 市场依据
-   - 分析集成
-   - 引擎专属实现
-   - Agent 审批流程
+1. 使用初始化流程创建项目和实际 `project-config.json`。
+2. 使用市场分析模板完成市场验证。
+3. Go 决策后，根据项目模式创建 GDD、引擎设置和分析方案。
 
-### 协调模板
-7. **[handoff_template.md](handoff_template.md)** - Agent 通信
-   - 市场情报验证
-   - 技术协调
-   - 质量保证
-   - 多 Agent 签署
+### 需求开发
 
-## 🎯 模板类别
+1. 使用功能规格描述玩家行为、规则、边界和验收。
+2. 新增共享或复杂系统，或修改公共接口、协议、存档、渲染管线、并发模型和性能预算时，创建技术设计。
+3. 涉及长期影响、明显替代方案或难以逆转的选择时，创建 ADR。
+4. 跨角色交付时，使用交接模板记录版本、输入、输出、证据和剩余风险。
 
-### 市场驱动开发
-包含市场情报的模板：
-- 市场分析模板
-- GDD 模板（市场章节）
-- 功能规格模板（市场依据）
+### 按项目模式
 
-### 数据辅助决策
-包含分析集成的模板：
-- 分析设置模板
-- 项目配置模板（指标框架）
-- 功能规格模板（A/B 测试）
+| 模式 | 最小建议 |
+| --- | --- |
+| 设计模式 | 项目配置、市场分析、GDD；按需增加分析方案 |
+| 原型模式 | 项目配置、市场分析、引擎设置、功能规格；高风险试验增加技术设计或 ADR |
+| 开发模式 | 根据实际系统使用全部适用模板，并维护迁移、验收和交接记录 |
 
-### 引擎优化开发
-包含引擎专属指南的模板：
-- 引擎设置模板
-- GDD 模板（技术章节）
-- 功能规格模板（实现章节）
+模板选择应与项目阶段和风险匹配，不要求为不适用的工作创建空文档。
 
-### Agent 协调
-用于团队通信的模板：
-- 交接模板
-- 所有模板（Agent 签署章节）
+## 状态与证据
 
-## 🚀 使用指南
+项目文档应区分：
 
-### 启动新项目
-1. 使用 **project_config_template.json** 完成初始项目设置
-2. 使用 **market_analysis_template.md** 进行市场验证
-3. 使用 **analytics_setup_template.md** 建立数据框架
-4. 使用 **engine_setup_template.md** 配置技术环境
+- **草案**：方案尚未批准。
+- **评审中**：正在收集跨专业意见。
+- **已批准**：方案可以实施，但不代表已经完成。
+- **已实现**：正文与当前实现一致。
+- **已验证**：当前实现已在声明环境中通过测试或测量。
+- **已废弃**：不再适用，并链接替代文档。
 
-### 开发期间
-1. 使用 **feature_spec_template.md** 定义新功能
-2. 使用 **handoff_template.md** 协调 Agent
-3. 随设计演进更新 **gdd_template.md**
+历史报告不能作为当前版本的通过证据。所有测试与性能结论应记录实际环境、方法、结果和证据位置。
 
-### Agent 专属用法
-- **市场分析 Agent**：market_analysis_template.md
-- **数据科学 Agent**：analytics_setup_template.md
-- **技术 Agent**：engine_setup_template.md
-- **所有 Agent**：handoff_template.md
+## 使用要求
 
-## 🔧 模板定制
+- 复制模板后替换所有方括号占位内容。
+- 不适用章节保留标题并写明具体理由，避免评审遗漏。
+- 使用相对链接关联配置、规格、源码、测试和报告。
+- 数字写明单位、环境、来源和通过标准；缺少批准预算时写“待确认”。
+- 文档状态必须与实现和验证阶段一致。
+- 图中的组件、状态和调用必须映射到实际实现或明确标记的设计目标。
+- 公共接口、协议和存档变化必须说明兼容、迁移和回滚。
 
-### 项目专属适配
-创建项目时会自动定制模板：
-- 填充引擎专属章节
-- 调整平台要求
-- 集成市场背景
-- 应用 Agent 团队配置
+## 修改模板
 
-### 手动定制
-可通过以下步骤定制模板：
-1. 将模板复制到项目目录
-2. 用项目值更新占位符
-3. 添加项目专属章节
-4. 删除不适用的章节
+1. 确认模板是否被初始化脚本、Agent、测试或其他文档引用。
+2. 保留仍在使用的占位符、章节和交接字段。
+3. 同步更新所有引用、模板清单和使用说明。
+4. 验证 Markdown 相对链接和 Mermaid 语法。
+5. 若模板参与自动生成，运行对应项目初始化与回归检查。
 
-## 📊 与 Agent 系统集成
+当前并非所有模板都由初始化器自动生成。不要仅根据模板存在就声称新项目会自动获得对应文档。
 
-### 自动使用模板
-Agent 系统会在以下场景自动使用这些模板：
-- 创建新项目（project_config_template.json）
-- 生成项目文档（gdd_template.md）
-- 设置分析（analytics_setup_template.md）
-- 配置引擎设置（engine_setup_template.md）
+## 相关文档
 
-### Agent 协调
-模板包含以下签署章节：
-- 多 Agent 协作
-- 质量验证
-- 里程碑跟踪
-- 审批流程
-
-## 🎮 引擎专属功能
-
-### Godot 模板
-- GDScript 模式和约定
-- 基于节点的架构指南
-- 信号驱动编程
-- 资源管理最佳实践
-
-### Unity 模板
-- C# 组件架构
-- ScriptableObject 模式
-- 事件驱动设计
-- Package Manager 集成
-
-### Unreal Engine 模板
-- Blueprint 与 C++ 混合方案
-- Gameplay Framework 模式
-- 基于组件的架构
-- 平台专属优化
-
-## 📈 市场情报集成
-
-### 市场分析组成
-所有模板均包含市场注意事项：
-- 竞争定位
-- 玩家需求验证
-- 收入模式匹配
-- 市场风险评估
-
-### 数据科学集成
-模板支持以下分析工作：
-- 事件追踪规格
-- 性能监控
-- A/B 测试框架
-- 隐私合规
-
-## ✅ 质量保证
-
-### 模板验证
-每个模板均包含：
-- 必填字段验证
-- Agent 审批检查点
-- 质量门禁
-- 测试要求
-
-### 生产就绪
-模板适用于：
-- 专业游戏开发
-- 多平台部署
-- 市场驱动决策
-- 数据辅助优化
-
-## 🔄 版本控制
-
-### 模板版本管理
-- 模板随 Agent 系统一同进行版本管理
-- 更新时保持向后兼容
-- 重大变更会提供迁移指南
-
-### 项目模板快照
-- 每个项目记录所使用的模板版本
-- 确保整个开发过程的一致性
-- 支持模板持续演进
-
-## 📚 其他资源
-
-### 文档
-- [Agent 职责](../项目/项目成员/成员职责.md)
-- [Agent 协作](../项目/项目成员/成员协作.md)
+- [项目文档模板](../项目/项目结构/项目文档模板.md)
+- [技术指南](../技术/README.md)
 - [项目配置](../项目/项目结构/项目配置.md)
-- [引擎专属结构与验证](../../.trae/rules/project/project-structure-and-validation.md)
-
-### 示例
-- 在 `projects/` 目录中查看示例实现
-- 查看已完成项目中的模板使用方式
-- 查阅 Agent 文档了解模板集成
-
----
-
-## 🎯 模板选择指南
-
-### 仅设计项目
-**必需模板：**
-- project_config_template.json
-- market_analysis_template.md
-- gdd_template.md
-
-**可选模板：**
-- analytics_setup_template.md（用于指标规划）
-
-### 原型项目
-**必需模板：**
-- project_config_template.json
-- market_analysis_template.md
-- engine_setup_template.md
-- feature_spec_template.md
-
-**可选模板：**
-- analytics_setup_template.md
-- handoff_template.md
-
-### 完整开发项目
-**建议使用所有模板：**
-- 使用完整模板套件支持全面开发
-- 完整的 Agent 协调和验证
-- 市场情报和数据科学集成
-- 引擎优化和质量保证
-
----
-
-*模板会自动集成到 Game AI Studio 工作流中，也支持在自定义工作流中手动使用。*
+- [项目结构与验证](../../.trae/rules/project/project-structure-and-validation.md)
