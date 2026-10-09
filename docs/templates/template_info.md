@@ -82,6 +82,6 @@
 ## 相关文档
 
 - [项目文档模板](../项目/项目结构/项目文档模板.md)
-- [技术指南](../技术/README.md)
+- [技术指南](../部门/技术/README.md)
 - [项目配置](../项目/项目结构/项目配置.md)
 - [项目结构与验证](../../.trae/rules/project/project-structure-and-validation.md)

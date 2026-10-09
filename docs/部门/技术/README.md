@@ -28,6 +28,6 @@
 
 ### 项目模板
 
-- [技术设计模板](../templates/technical_design_template.md)：复杂系统、公共接口、协议、存档或性能变更的设计记录。
-- [架构决策记录模板](../templates/architecture_decision_record_template.md)：记录重要技术决策及其后果。
-- [引擎设置模板](../templates/engine_setup_template.md)：记录项目实际采用的引擎、平台和工具链。
+- [技术设计模板](../../templates/technical_design_template.md)：复杂系统、公共接口、协议、存档或性能变更的设计记录。
+- [架构决策记录模板](../../templates/architecture_decision_record_template.md)：记录重要技术决策及其后果。
+- [引擎设置模板](../../templates/engine_setup_template.md)：记录项目实际采用的引擎、平台和工具链。
