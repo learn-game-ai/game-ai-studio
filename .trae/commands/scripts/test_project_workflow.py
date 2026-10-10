@@ -9,6 +9,7 @@ import tempfile
 import shutil
 from pathlib import Path
 from init_project import ProjectInitializer
+from agent_customizer import AgentCustomizer
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 SCRIPTS_DIR = Path(__file__).resolve().parent
@@ -76,6 +77,21 @@ def test_project_creation():
             print(f"FAIL: project_manager not active in {mode} mode")
             return False
         print(f"PASS: project_manager active in {mode} mode")
+
+    prototype_milestones = initializer.calculate_milestones("Short", "prototype")
+    if len(prototype_milestones) != 2:
+        print("FAIL: short prototype mode should create two milestones")
+        return False
+    print("PASS: short prototype milestones configured")
+
+    customizer = AgentCustomizer()
+    if customizer.base_agents_path != REPO_ROOT / ".trae" / "agents":
+        print("FAIL: agent customizer does not resolve the repository agent directory")
+        return False
+    if customizer.engine_configs_path != REPO_ROOT / "docs" / "engine_configs":
+        print("FAIL: agent customizer does not resolve engine configurations")
+        return False
+    print("PASS: agent customizer paths configured")
     
     # Test 4: Check projects directory can be created
     projects_dir = REPO_ROOT / "projects"

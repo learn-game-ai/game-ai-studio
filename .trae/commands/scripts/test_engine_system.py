@@ -10,8 +10,8 @@ import shutil
 from pathlib import Path
 from agent_customizer import AgentCustomizer
 
-REPO_ROOT = Path(__file__).resolve().parents[4]
-SCRIPTS_DIR = REPO_ROOT / ".trae" / "skills" / "game_ai_studio" / "scripts"
+REPO_ROOT = Path(__file__).resolve().parents[3]
+SCRIPTS_DIR = Path(__file__).resolve().parent
 
 
 def test_engine_configs():
@@ -19,7 +19,7 @@ def test_engine_configs():
     print("Testing Engine Configurations...")
     
     engines = ["godot", "unity", "unreal"]
-    engine_configs_path = REPO_ROOT / "engine_configs"
+    engine_configs_path = REPO_ROOT / "docs" / "engine_configs"
     
     for engine in engines:
         config_file = engine_configs_path / f"{engine}_config.json"

@@ -637,6 +637,23 @@ renderer/rendering_method="forward_plus"
                 months = 2
                 # Add more detailed milestones for medium timeline
                 pass
+
+        elif mode == 'prototype':
+            if timeline == 'Short':
+                milestones = [
+                    {
+                        "name": "Core Mechanic Prototype",
+                        "target_date": (today + timedelta(weeks=1)).strftime("%Y-%m-%d"),
+                        "deliverables": ["Rotation interaction", "Obstacle behavior", "Playable test level"],
+                        "success_criteria": ["Core interaction is playable", "Primary technical risk assessed"]
+                    },
+                    {
+                        "name": "Prototype Validation",
+                        "target_date": (today + timedelta(weeks=3)).strftime("%Y-%m-%d"),
+                        "deliverables": ["Validated core loop", "Playtest findings", "Performance evidence"],
+                        "success_criteria": ["Core loop validated", "Performance target assessed", "Stakeholder decision recorded"]
+                    }
+                ]
         
         return milestones
     

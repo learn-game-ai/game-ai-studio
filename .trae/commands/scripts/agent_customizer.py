@@ -5,13 +5,13 @@ import shutil
 from pathlib import Path
 from typing import Dict, Any
 
-REPO_ROOT = Path(__file__).resolve().parents[4]
+REPO_ROOT = Path(__file__).resolve().parents[3]
 
 
 class AgentCustomizer:
     def __init__(self):
         self.base_agents_path = REPO_ROOT / ".trae" / "agents"
-        self.engine_configs_path = REPO_ROOT / "engine_configs"
+        self.engine_configs_path = REPO_ROOT / "docs" / "engine_configs"
         
     def customize_agents_for_project(self, project_path: Path, project_config: Dict[str, Any]):
         """Create customized agents for a specific project"""
