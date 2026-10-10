@@ -35,7 +35,7 @@ Game AI Studio 是一套运行在 Trae 工作区中的 AI 游戏开发团队系�
 读取 .trae/agents/game_ai_studio.md，并初始化项目 [name]。
 ```
 
-`game_ai_studio` Agent 会读取对应 Skill，收集缺失配置，组织市场验证，并在适当阶段调用初始化器创建项目。`.trae/skills/game_ai_studio/scripts/init_project.py` 是 Agent 使用的内部交互式实现，不是推荐的用户入口。
+`game_ai_studio` Agent 会读取对应 Skill，收集缺失配置，组织市场验证，并在适当阶段调用初始化器创建项目。
 
 ### 3. 检查生成结果
 

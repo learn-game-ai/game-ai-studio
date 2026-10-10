@@ -37,13 +37,7 @@ description: 通过市场验证、Agent 激活、阶段门禁和报告来初始�
 
 ### 3. 初始化项目
 
-game_ai_studio Agent 在完成需求收集和市场验证后，调用定义于 `.trae/commands/createproject.md` 的项目初始化命令：
-
-```text
-/createproject
-```
-
-不得绕过该命令直接运行初始化脚本。用户应通过 `.trae/agents/game_ai_studio.md` 发起初始化，由game_ai_studio Agent 按本 Skill 调用命令。
+game_ai_studio Agent 在完成需求收集和市场验证后，调用 `/createproject`。
 
 初始化器会将项目写入仓库根目录下的：
 

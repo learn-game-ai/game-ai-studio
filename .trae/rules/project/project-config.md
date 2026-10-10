@@ -9,7 +9,7 @@ alwaysApply: true
 - 每个游戏项目必须在 `projects/[project-name]/project-config.json` 保存独立配置。
 - `project-config.json` 是项目身份、状态、团队、规则、目标、里程碑和风险的项目级事实来源。
 - 处理具体项目前必须先读取该项目的配置，不得使用其他项目的配置或仅凭通用文档作出项目结论。
-- 初始化器 `.trae/skills/game_ai_studio/scripts/init_project.py` 负责生成实际配置；`docs/templates/project_config_template.json` 仅作为扩展结构参考。两者不一致时，以目标项目的实际配置和初始化器行为为准。
+- 初始化器 `/createproject` 负责生成实际配置；`docs/templates/project_config_template.json` 仅作为扩展结构参考。两者不一致时，以目标项目的实际配置和初始化器行为为准。
 
 ## 配置内容
 
