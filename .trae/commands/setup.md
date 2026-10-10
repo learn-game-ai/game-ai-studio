@@ -1,5 +1,5 @@
 ---
-name: kickoff
+name: setup
 description: 启动项目开发
 type: command
 ---

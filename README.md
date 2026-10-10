@@ -16,7 +16,7 @@ Game AI Studio 是一套运行在 Trae 工作区中的 AI 游戏开发团队系�
 
 ## 快速开始
 
-/kickoff
+/setup
 
 ### 建立或更新执行计划
 "读取 .trae/agents/project_manager.md 和 projects/[name]/project-config.json，并更新项目计划和状态。"
