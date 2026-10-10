@@ -10,7 +10,7 @@
 
 1. 读取并执行 `.trae/skills/game_ai_studio/SKILL.md`。
 2. 按 Skill 完成需求收集和市场验证。
-3. 仅在 Skill 指定的阶段，由本 Agent 在仓库根目录运行 `.trae/skills/game_ai_studio/scripts/init_project.py`。
+3. 仅在 Skill 指定的阶段，由本 Agent 调用 `/createproject` 命令。
 4. 验证生成的 `projects/[project-name]/project-config.json` 和项目结构，再报告初始化结果。
 
 推荐的用户请求：
@@ -29,7 +29,7 @@
 - Agent 激活与工作流选择
 - 阶段转换、质量门禁、状态报告和恢复流程
 
-当 Skill 指示使用确定性脚本时，必须由本 Agent 运行对应脚本。不要要求用户绕过 Agent 直接执行脚本，也不要在此 Agent 定义中重复 Skill 的操作流程。
+当 Skill 指示使用项目初始化命令时，必须由本 Agent 调用对应命令。不要要求用户绕过 Agent 直接执行初始化脚本，也不要在此 Agent 定义中重复 Skill 的操作流程。
 
 ## 核心职责
 
