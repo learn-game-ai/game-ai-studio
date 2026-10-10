@@ -7,10 +7,10 @@ from datetime import datetime
 from pathlib import Path
 import shutil
 
-REPO_ROOT = Path(__file__).resolve().parents[4]
-SCRIPTS_DIR = REPO_ROOT / ".trae" / "skills" / "game_ai_studio" / "scripts"
-PROJECT_MANAGER_COMMAND = "python .trae/skills/game_ai_studio/scripts/project_manager.py"
-INIT_PROJECT_COMMAND = "python .trae/skills/game_ai_studio/scripts/init_project.py"
+REPO_ROOT = Path(__file__).resolve().parents[3]
+SCRIPTS_DIR = Path(__file__).resolve().parent
+PROJECT_MANAGER_COMMAND = "/project_manager"
+INIT_PROJECT_COMMAND = "/createproject"
 
 
 class ProjectManager:

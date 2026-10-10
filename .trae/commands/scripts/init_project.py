@@ -7,7 +7,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from agent_customizer import AgentCustomizer
 
-REPO_ROOT = Path(__file__).resolve().parents[4]
+REPO_ROOT = Path(__file__).resolve().parents[3]
 
 
 class ProjectInitializer:

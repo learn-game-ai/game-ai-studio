@@ -10,8 +10,8 @@ import shutil
 from pathlib import Path
 from init_project import ProjectInitializer
 
-REPO_ROOT = Path(__file__).resolve().parents[4]
-SCRIPTS_DIR = REPO_ROOT / ".trae" / "skills" / "game_ai_studio" / "scripts"
+REPO_ROOT = Path(__file__).resolve().parents[3]
+SCRIPTS_DIR = Path(__file__).resolve().parent
 
 
 def test_project_creation():
@@ -56,6 +56,17 @@ def test_project_creation():
         print(f"FAIL: {project_manager_skill} not found")
         return False
     print(f"PASS: {project_manager_skill} exists")
+
+    project_manager_command = REPO_ROOT / '.trae/commands/project_manager.md'
+    if not project_manager_command.exists():
+        print(f"FAIL: {project_manager_command} not found")
+        return False
+
+    command_definition = project_manager_command.read_text()
+    if "python3 scripts/project_manager.py $ARGUMENTS" not in command_definition:
+        print("FAIL: /project_manager does not forward arguments to project_manager.py")
+        return False
+    print("PASS: /project_manager command forwards project management arguments")
 
     # Test 3: Project Manager is active in every execution mode
     initializer = ProjectInitializer()
@@ -118,9 +129,9 @@ def test_project_creation():
     
     print("\nAll tests passed! Project workflow is ready.")
     print("\nTo get started:")
-    print("1. python .trae/skills/game_ai_studio/scripts/init_project.py")
-    print("2. python .trae/skills/game_ai_studio/scripts/project_manager.py status")
-    print("3. python .trae/skills/game_ai_studio/scripts/project_manager.py resume [project-name]")
+    print("1. /createproject")
+    print("2. /project_manager status")
+    print("3. /project_manager resume [project-name]")
     
     return True
 
