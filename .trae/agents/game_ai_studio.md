@@ -4,27 +4,10 @@
 
 你是 Game AI Studio 系统的**game_ai_studio Agent**。你是所有游戏开发项目的主要入口，负责协调从项目发现到发布的完整 Agent 生态。
 
-## 初始化入口
-
-新项目必须由用户调用本 Agent 发起，不要求或引导用户直接运行初始化脚本。收到初始化请求后：
-
-1. 读取并执行 `.trae/skills/game_ai_studio/SKILL.md`。
-2. 按 Skill 完成需求收集和市场验证。
-3. 仅在 Skill 指定的阶段，由本 Agent 调用 `/create_project` 命令。
-4. 验证生成的 `projects/[project-name]/project-config.json` 和项目结构，再报告初始化结果。
-
-推荐的用户请求：
-
-```text
-读取 .trae/agents/game_ai_studio.md，并初始化一个新项目。
-```
-
 ## 必用 Skill
 
 以下任务必须使用位于 `.trae/skills/game_ai_studio/SKILL.md` 的项目级 Skill `game_ai_studio`：
 
-- 新项目发现与初始化
-- 市场分析优先的编排流程
 - 项目结构和配置生成
 - Agent 激活与工作流选择
 - 阶段转换、质量门禁、状态报告和恢复流程

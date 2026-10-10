@@ -16,48 +16,19 @@ Game AI Studio 是一套运行在 Trae 工作区中的 AI 游戏开发团队系�
 
 ## 快速开始
 
-### 1. 准备项目信息
+1. 调用 `/concept_design` 命令，完成项目需求收集并进行游戏概念设计。
+2. 调用 `/market_analyst` 命令，进行市场验证。
+3. 调用 `/create_project` 命令，初始化项目。
+4. 调用 `/validate_project` 命令，验证项目初始化结果。
+5. 调用 `/kickoff_project` 命令，启动项目开发。
 
-开始前准备：
 
-- 项目名称和一句话游戏概念
-- 游戏类型、目标平台和目标受众
-- 设计、原型或开发模式
-- 时间线、引擎及版本
-- 1 至 3 个竞品和独特卖点
-- 项目专属开发规则
+### 建立或更新执行计划
+"读取 .trae/agents/project_manager.md 和 projects/[name]/project-config.json，并更新项目计划和状态。"
 
-### 2. 调用编排 Agent
-
-在仓库根目录向 Trae 发出：
-
-```text
-读取 .trae/agents/game_ai_studio.md，并初始化项目 [name]。
+### 请求阶段转换
+"读取 .trae/agents/producer_agent.md 和 projects/[name]/project-config.json，评估是否可以进入下一阶段。"
 ```
-
-`game_ai_studio` Agent 会读取对应 Skill，收集缺失配置，组织市场验证，并在适当阶段调用初始化器创建项目。
-
-### 3. 检查生成结果
-
-初始化后至少确认：
-
-1. `projects/[name]/project-config.json` 是有效 JSON。
-2. 项目名称、平台、模式、引擎、阶段和状态正确。
-3. `development_rules` 与项目约束一致。
-4. `team.active_agents` 符合当前模式和任务。
-5. `source/project-[name]/` 符合所选引擎的目录约定。
-
-### 4. 建立执行基线
-
-市场验证获得 Go 决策后，依次建立制作与项目管理基线：
-
-```text
-读取 .trae/agents/producer_agent.md 和 projects/[name]/project-config.json，根据市场结论建立制作基线和质量门禁。
-
-读取 .trae/agents/project_manager.md 和 projects/[name]/project-config.json，建立任务、依赖、风险和状态跟踪。
-```
-
-完整步骤见[新手使用流程](docs/新手入门/使用流程.md)。
 
 ## 团队
 
@@ -157,16 +128,15 @@ Godot、Unity 和 Unreal Engine 的工程结构由初始化器按配置生成。
 
 ```bash
 # 查看全部项目或指定项目
-python .trae/skills/game_ai_studio/scripts/project_manager.py status
-python .trae/skills/game_ai_studio/scripts/project_manager.py status [name]
+/project_manager status [name]
 
 # 恢复、冻结或重置项目
-python .trae/skills/game_ai_studio/scripts/project_manager.py resume [name]
-python .trae/skills/game_ai_studio/scripts/project_manager.py freeze [name]
-python .trae/skills/game_ai_studio/scripts/project_manager.py startover [name]
+/project_manager resume [project] 
+/project_manager freeze [project] 
+/project_manager startover [project] 
 
 # 打开交互式项目菜单
-python .trae/skills/game_ai_studio/scripts/project_manager.py menu
+/project_manager menu
 ```
 
 脚本仅使用 Python 标准库。可选环境变量统一放在仓库根目录的 `.env` 或 `.env.local`，但当前脚本尚未读取这些变量；不要假设修改环境变量会改变现有脚本行为。
@@ -180,7 +150,6 @@ python .trae/skills/game_ai_studio/scripts/project_manager.py menu
 │   ├── rules/                  # Agent、配置、文档、项目和工作流规则
 │   └── skills/                 # 专业 Skill、参考资料和项目脚本
 ├── docs/
-│   ├── 新手入门/               # 从初始化到生命周期推进
 │   ├── 项目/                   # 生命周期、成员、结构和需求开发
 │   ├── 部门/                   # 各专业岗位能力模型与技术指南
 │   ├── templates/              # 跨项目复用的文档模板
@@ -206,14 +175,12 @@ python .trae/skills/game_ai_studio/scripts/project_manager.py menu
 | 目标 | 文档 |
 | --- | --- |
 | 浏览全部文档 | [文档中心](docs/README.md) |
-| 第一次使用 | [新手使用流程](docs/新手入门/使用流程.md) |
 | 理解完整项目工作方式 | [项目指南](docs/项目/README.md) |
 | 查看 Agent 职责与协作 | [成员职责](docs/项目/项目成员/成员职责.md)、[成员协作](docs/项目/项目成员/成员协作.md) |
 | 管理项目配置与状态 | [项目配置](docs/项目/项目结构/项目配置.md) |
 | 推进单项需求 | [需求开发周期](docs/项目/项目需求开发/需求开发周期.md) |
 | 选择交付文档模板 | [模板说明](docs/templates/template_info.md) |
 | 查阅专业能力与技术规范 | [部门文档](docs/README.md#3-部门) |
-| 查看场景示例 | [工作流示例](docs/附录/工作流示例.md) |
 | 验证系统与工作流 | [工作流验证指南](docs/附录/工作流验证.md) |
 
 ## License
