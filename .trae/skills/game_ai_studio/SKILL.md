@@ -37,7 +37,7 @@ description: 通过市场验证、Agent 激活、阶段门禁和报告来初始�
 
 ### 3. 初始化项目
 
-game_ai_studio Agent 在完成需求收集和市场验证后，调用 `/createproject`。
+game_ai_studio Agent 在完成需求收集和市场验证后，调用 `/create_project`。
 
 初始化器会将项目写入仓库根目录下的：
 

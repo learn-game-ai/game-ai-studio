@@ -129,7 +129,7 @@ def test_project_creation():
     
     print("\nAll tests passed! Project workflow is ready.")
     print("\nTo get started:")
-    print("1. /createproject")
+    print("1. /create_project")
     print("2. /project_manager status")
     print("3. /project_manager resume [project-name]")
     

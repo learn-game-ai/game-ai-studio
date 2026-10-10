@@ -10,7 +10,7 @@ import shutil
 REPO_ROOT = Path(__file__).resolve().parents[3]
 SCRIPTS_DIR = Path(__file__).resolve().parent
 PROJECT_MANAGER_COMMAND = "/project_manager"
-INIT_PROJECT_COMMAND = "/createproject"
+INIT_PROJECT_COMMAND = "/create_project"
 
 
 class ProjectManager:

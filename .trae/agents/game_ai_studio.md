@@ -10,7 +10,7 @@
 
 1. 读取并执行 `.trae/skills/game_ai_studio/SKILL.md`。
 2. 按 Skill 完成需求收集和市场验证。
-3. 仅在 Skill 指定的阶段，由本 Agent 调用 `/createproject` 命令。
+3. 仅在 Skill 指定的阶段，由本 Agent 调用 `/create_project` 命令。
 4. 验证生成的 `projects/[project-name]/project-config.json` 和项目结构，再报告初始化结果。
 
 推荐的用户请求：
